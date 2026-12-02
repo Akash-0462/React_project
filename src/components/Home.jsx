@@ -6,7 +6,7 @@ function Home({number}) {
   return (
     <>
     <Navbar/>
-    <div>Welcome to {name}</div>
+    <div>Welcome to Gavali Family{name}</div>
     <h1>{number}</h1>
     <Footer/>
     </>
